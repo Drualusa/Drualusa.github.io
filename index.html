@@ -177,6 +177,7 @@
         <div class="tab" data-tab="work2">第二次作业</div>
         <div class="tab" data-tab="work3">第三次作业</div>
         <div class="tab" data-tab="work4">第四次作业</div>
+        <div class="tab" data-tab="work5">第五次作业</div>
     </div>
     <div class="work-item" id="work1">
         <div class="work-card">
@@ -254,6 +255,25 @@
             </div>
         </div>
     </div>
+    <div class="work-item" id="work5" style="display:none;">
+        <div class="work-card">
+            <model-viewer
+                id="mv5"
+                src="Interior design + lighting arrangement.glb"
+                alt="第五次作业模型"
+                auto-rotate
+                camera-controls>
+            </model-viewer>
+            <div class="desc">
+                <h3>第五次作业</h3>
+                <p>在这里填写第五次作业的说明文字。</p >
+                <div class="card-buttons">
+                    <button class="ctrl-btn wire-btn" id="wireBtn5">切换 / 线框</button>
+                    <a class="ctrl-btn dl-btn" href="Interior design + lighting arrangement.max" download>下载 .max</a >
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 <script>
     const enterBtn = document.getElementById("enterBtn");
@@ -278,16 +298,16 @@
      const modelSet = [
         {
             viewer: document.getElementById("mv1"),
-btn: document.getElementById("wireBtn1"),
+            btn: document.getElementById("wireBtn1"),
             normalSrc: "Sofa.glb",
-            wireSrc: "",
+            wireSrc: "Sofa - pure wireframe.glb",
             isWire: false
         },
         {
             viewer: document.getElementById("mv2"),
             btn: document.getElementById("wireBtn2"),
             normalSrc: "Backcase.glb",
-            wireSrc: "",
+            wireSrc: "Backcase - pure wireframe.glb",
             isWire: false
         },
         {
@@ -302,6 +322,13 @@ btn: document.getElementById("wireBtn1"),
             btn: document.getElementById("wireBtn4"),
             normalSrc: "House.glb",
             wireSrc: "House - pure wireframe.glb",
+            isWire: false
+        },
+        {
+            viewer: document.getElementById("mv5"),
+            btn: document.getElementById("wireBtn5"),
+            normalSrc: "Interior design + lighting arrangement.glb",
+            wireSrc: "Interior design + lighting arrangement - pure wireframe.glb",
             isWire: false
         }
     ];
